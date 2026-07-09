@@ -1,0 +1,8 @@
+version: 2
+updates:
+  # No npm dependencies (build-list.mjs is plain Node, awesome-lint runs via npx).
+  # Keep the Actions themselves current.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
