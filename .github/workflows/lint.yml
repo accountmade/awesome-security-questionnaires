@@ -1,0 +1,28 @@
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # readme.md is generated from entries.json — fail if it drifted out of sync.
+      - name: README in sync with entries.json
+        run: |
+          node build-list.mjs
+          git diff --exit-code readme.md \
+            || { echo "::error::readme.md is stale. Run 'node build-list.mjs' and commit the result."; exit 1; }
+
+      - name: awesome-lint
+        run: npx --yes awesome-lint
