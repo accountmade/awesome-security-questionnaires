@@ -57,6 +57,7 @@ Software that helps a vendor answer inbound security questionnaires from a reusa
 - [Iris](https://heyiris.ai/) - AI tool that generates security questionnaire and RFP answers from a knowledge base for reviewer approval.
 - [Workstreet](https://www.workstreet.com/) - Managed service that completes security questionnaires and compliance work using experts and automation.
 - [TrustCloud TrustShare](https://www.trustcloud.ai/) - Security assurance platform whose TrustShare module pre-fills customer questionnaires and hosts a trust page.
+- [SheetShield](https://getsheetshield.com) - Browser-local Excel (.xlsx) security questionnaire filler that patches OOXML cells directly to preserve dropdowns, formulas, and formatting, with an [open-source OOXML patcher](https://github.com/xiangxu115/xlsx-cell-patcher).
 
 ## Compliance automation platforms (evidence sources)
 
