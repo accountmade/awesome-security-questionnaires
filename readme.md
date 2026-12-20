@@ -57,6 +57,7 @@ Software that helps a vendor answer inbound security questionnaires from a reusa
 - [Iris](https://heyiris.ai/) - AI tool that generates security questionnaire and RFP answers from a knowledge base for reviewer approval.
 - [Workstreet](https://www.workstreet.com/) - Managed service that completes security questionnaires and compliance work using experts and automation.
 - [TrustCloud TrustShare](https://www.trustcloud.ai/) - Security assurance platform whose TrustShare module pre-fills customer questionnaires and hosts a trust page.
+- [Rampwire](https://rampwire.app/) - Drafts answers to security questionnaires (SOC 2, HECVAT, SIG, CAIQ) from a company's own documents, with citations and confidence flags.
 
 ## Compliance automation platforms (evidence sources)
 

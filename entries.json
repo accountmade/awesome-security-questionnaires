@@ -174,6 +174,11 @@
           "name": "TrustCloud TrustShare",
           "url": "https://www.trustcloud.ai/",
           "description": "Security assurance platform whose TrustShare module pre-fills customer questionnaires and hosts a trust page."
+        },
+        {
+          "name": "Rampwire",
+          "url": "https://rampwire.app/",
+          "description": "Drafts answers to security questionnaires (SOC 2, HECVAT, SIG, CAIQ) from a company's own documents, with citations and confidence flags."
         }
       ]
     },
